@@ -1,0 +1,281 @@
+.product-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0d1f0d 0%, #1a2f1a 100%);
+  color: #e8f5e9;
+}
+
+/* Navbar */
+.product-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(165,214,167,0.15);
+  gap: 1rem;
+}
+
+.product-nav .nav-brand {
+  font-family: 'Georgia', serif;
+  font-size: 1.3rem;
+  color: #a5d6a7;
+  cursor: pointer;
+  white-space: nowrap;
+  font-weight: bold;
+}
+
+.nav-center {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  flex: 1;
+}
+
+.category-pill {
+  background: none;
+  border: 1px solid rgba(165,214,167,0.3);
+  color: #c8e6c9;
+  padding: 0.35rem 0.9rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.category-pill:hover, .category-pill.active {
+  background: #2e7d32;
+  border-color: #66bb6a;
+  color: white;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nav-link {
+  background: none;
+  border: 1px solid rgba(165,214,167,0.3);
+  color: #c8e6c9;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  background: rgba(46,125,50,0.5);
+  color: white;
+}
+
+.cart-btn {
+  position: relative;
+  background: #2e7d32;
+  border: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.cart-btn:hover {
+  background: #388e3c;
+}
+
+.cart-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #e53935;
+  color: white;
+  font-size: 0.65rem;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Header */
+.product-header {
+  text-align: center;
+  padding: 3rem 2rem 1.5rem;
+}
+
+.product-header h1 {
+  font-family: 'Georgia', serif;
+  font-size: 2.5rem;
+  color: #a5d6a7;
+  margin-bottom: 0.5rem;
+}
+
+.product-header p {
+  color: #81c784;
+  font-size: 1.05rem;
+}
+
+/* Categories */
+.categories-wrapper {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 1rem 2rem 4rem;
+}
+
+.category-section {
+  margin-bottom: 3.5rem;
+}
+
+.category-title {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(165,214,167,0.2);
+}
+
+.cat-emoji {
+  font-size: 1.8rem;
+}
+
+.category-title h2 {
+  font-family: 'Georgia', serif;
+  font-size: 1.5rem;
+  color: #a5d6a7;
+  flex: 1;
+}
+
+.cat-count {
+  font-size: 0.8rem;
+  color: #81c784;
+  background: rgba(46,125,50,0.3);
+  padding: 0.25rem 0.7rem;
+  border-radius: 12px;
+}
+
+/* Plants Grid */
+.plants-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.2rem;
+}
+
+.plant-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(165,214,167,0.15);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.plant-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(165,214,167,0.4);
+}
+
+.plant-card.in-cart {
+  border-color: rgba(102,187,106,0.5);
+  background: rgba(46,125,50,0.12);
+}
+
+.plant-img-wrapper {
+  position: relative;
+  height: 160px;
+  overflow: hidden;
+}
+
+.plant-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.plant-card:hover .plant-img-wrapper img {
+  transform: scale(1.05);
+}
+
+.in-cart-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #2e7d32;
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.plant-info {
+  padding: 0.9rem;
+}
+
+.plant-info h3 {
+  font-size: 0.95rem;
+  color: #c8e6c9;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+.plant-info p {
+  font-size: 0.78rem;
+  color: #81c784;
+  margin-bottom: 0.8rem;
+  line-height: 1.4;
+}
+
+.plant-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.price {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #a5d6a7;
+}
+
+.add-btn {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.75rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.add-btn:hover:not(:disabled) {
+  background: #388e3c;
+  transform: scale(1.03);
+}
+
+.add-btn.added, .add-btn:disabled {
+  background: #1b5e20;
+  color: #a5d6a7;
+  cursor: not-allowed;
+  opacity: 0.8;
+}

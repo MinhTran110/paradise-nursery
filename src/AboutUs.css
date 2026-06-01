@@ -1,0 +1,115 @@
+.about-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a2f1a 0%, #2d4a2d 50%, #1a3a2a 100%);
+  color: #e8f5e9;
+  font-family: 'Georgia', serif;
+}
+
+.about-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+}
+
+.about-nav .nav-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #a5d6a7;
+}
+
+.about-nav .nav-links button {
+  background: none;
+  border: 1px solid #81c784;
+  color: #c8e6c9;
+  padding: 0.4rem 1rem;
+  margin-left: 0.5rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.about-nav .nav-links button:hover {
+  background: #2e7d32;
+  color: white;
+}
+
+.about-hero {
+  text-align: center;
+  padding: 4rem 2rem 2rem;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  color: #a5d6a7;
+  margin-bottom: 0.5rem;
+}
+
+.about-hero .tagline {
+  font-size: 1.2rem;
+  color: #81c784;
+  font-style: italic;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+.about-section {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(165,214,167,0.2);
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.section-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-section h2 {
+  color: #a5d6a7;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.about-section p, .about-section li {
+  color: #c8e6c9;
+  line-height: 1.7;
+  margin-bottom: 0.5rem;
+}
+
+.about-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-cta {
+  text-align: center;
+  padding: 3rem;
+}
+
+.cta-btn {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 1rem 3rem;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.cta-btn:hover {
+  background: #388e3c;
+  transform: scale(1.05);
+}
